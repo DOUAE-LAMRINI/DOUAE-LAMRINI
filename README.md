@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">Hi there 👋, I'm Douae Lamrini</h1>
-<p align="center">🎓 First-year Artificial Intelligence Engineering student at ENIADB.<br/>
+<p align="center">🎓 Second-year Artificial Intelligence Engineering student at ENIADB.<br/>
 Passionate about smart systems, AI, IoT, and full-stack web development.</p>
 
 ---
